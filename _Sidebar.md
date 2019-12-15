@@ -2,6 +2,6 @@
 * How to create **Mission Asset**
 * How to create **Vehicle Asset**
 
-# Menu
+# Information
 * Vehicles
 [AU](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(AU)), [DE](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(DE)), [ES](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(ES)), [FR](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(FR)), [IT](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(IT)), [NL](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(NL)), [PL](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(PL)), [RU](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(RU)), [SE](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(SE)), [UK](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Vehicle-IDs-(UK))
