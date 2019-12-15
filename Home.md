@@ -1,1 +1,1 @@
-Welcome to the Mission-Chief.Bot wiki!
+The site is currently under construction! I therefore ask for your patience! The information will be provided accordingly. Otherwise, please feel free to go into more on the Discord Channel!
