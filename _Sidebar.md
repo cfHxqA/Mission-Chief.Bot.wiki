@@ -1,6 +1,6 @@
 # Assets
 * How to create **Mission Asset**
-* How to create **Vehicle Asset**
+* [How to create **Vehicle Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-Vehicle-Asset)
 
 # Information
 * Vehicles
