@@ -1,3 +1,6 @@
+# Settings
+* [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#basic)
+
 # Assets
 * How to create a **Mission Asset**
 * [How to create a **Vehicle Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Vehicle-Asset)
