@@ -9,6 +9,8 @@
 * [How to change the speed step?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-speed-step)
 ## Missions (Alliance)
 * [How to set up the alliance configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-alliance-configuration%3F#enable-disable-distance)
+## Missions (Forward)
+* [How to set up the forward configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-forward-configuration%3F#distance-enable-disable)
 
 # Assets
 * How to create a **Mission Asset**
