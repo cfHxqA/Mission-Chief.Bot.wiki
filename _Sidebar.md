@@ -1,5 +1,5 @@
 # Settings
-* [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#basic)
+* [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#login-license)
 
 # Assets
 * How to create a **Mission Asset**
