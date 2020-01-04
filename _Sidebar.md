@@ -1,5 +1,7 @@
 # Settings
 * [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#login-license)
+## Missions (Alliance)
+* [How to set up the alliance configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-alliance-configuration%3F#enable-disable-distance)
 
 # Assets
 * How to create a **Mission Asset**
