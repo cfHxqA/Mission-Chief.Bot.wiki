@@ -11,6 +11,8 @@
 * [How to set up the alliance configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-alliance-configuration%3F#enable-disable-distance)
 ## Missions (Forward)
 * [How to set up the forward configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-forward-configuration%3F#distance-enable-disable)
+## Missions (Share)
+* [How to set up the share configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-share-configuration%3F#enable-disable-missing-vehicle)
 
 # Assets
 * How to create a **Mission Asset**
