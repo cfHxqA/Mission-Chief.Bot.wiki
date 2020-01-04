@@ -23,9 +23,9 @@ Mission.Credits = 110;
 // Every mission needs vehicles. With the first function you can define entire "vehicle groups" with 
 // the minimum and maximum number of vehicles that must and can be sent.
 // With the lower function you can place individual vehicles without any vehicle group!
-Mission.SetVehicleMissing(new int[] { 0 }, 1,2);
+Mission.SetVehicleMissing(new int[] { 0 }, 1, 2);
 // OR
-Mission.SetVehicleMissing(0, 1,2);
+Mission.SetVehicleMissing(0, 1, 2);
 ```
 ### DO NOT FORGET!
 The **mission asset** file must be created in the respective server folder. Otherwise the necessary file is not found and the post-alarm does <u>NOT</u> work properly!
