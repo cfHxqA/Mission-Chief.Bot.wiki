@@ -2,6 +2,13 @@
 * [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#login-license)
 ## Missions (Alliance)
 * [How to set up the alliance configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-alliance-configuration%3F#enable-disable-distance)
+## Missions
+* [How to set up the distance?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-set-up-the-distance)
+* [How to de-/activate?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-de-activate)
+* [How to de-/activate pending/complete reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-de-activate-pendingcomplete-reaction)
+* [How to change the interval of mission reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-interval-of-mission-reaction)
+* [How to change the interval (revocation) of mission reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-interval-revocation-of-mission-reaction)
+* [How to change the speed step?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-speed-step)
 
 # Assets
 * How to create a **Mission Asset**
