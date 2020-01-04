@@ -22,7 +22,7 @@ Mission.Credits = 110;
 
 // Every mission needs vehicles. With the first function you can define entire "vehicle groups" with 
 // the minimum and maximum number of vehicles that must and can be sent.
-With the lower function you can place individual vehicles without any vehicle group!
+// With the lower function you can place individual vehicles without any vehicle group!
 Mission.SetVehicleMissing(new int[] { 0 }, 1,2);
 // OR
 Mission.SetVehicleMissing(0, 1,2);
