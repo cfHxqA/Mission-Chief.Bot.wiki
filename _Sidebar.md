@@ -13,6 +13,8 @@
 * [How to set up the forward configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-forward-configuration%3F#distance-enable-disable)
 ## Missions (Share)
 * [How to set up the share configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-share-configuration%3F#enable-disable-missing-vehicle)
+## Missions (Radio Station)
+* [How to set up the radio station configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-radio-station-configuration%3F)
 
 # Assets
 * How to create a **Mission Asset**
