@@ -17,7 +17,7 @@
 * [How to set up the radio station configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-radio-station-configuration%3F)
 
 # Assets
-* How to create a **Mission Asset**
+* [How to create a **Mission Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Mission-Asset)
 * [How to create a **Vehicle Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Vehicle-Asset)
 
 # Information
