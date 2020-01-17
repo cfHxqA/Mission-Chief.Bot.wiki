@@ -5,8 +5,8 @@ Here you can see a section of **config.json** in which you have to enter the use
 ```
 "environment" : {
   "country" : "de",
-  "username": "fhgbjknl@byom.de",
-  "password": "fhgbjknl"
+  "username": "CHANGEME",
+  "password": "CHANGEME"
 },
 ```
 A valid license is required to use the application. In the lower section you can see the part where your license key has to be entered!
