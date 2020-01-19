@@ -9,14 +9,15 @@ BaseDirectory="test"
 # declare the timeout for checking if process is terminated
 TimeoutValidation=60
 ```
-<br>
+
 In order for the service to work properly, the file path to the SH file must be specified. Please note where you upload the file and give the path to the directory!
 
-See **mission-chief.service**
+See **mission-chief.service**. **DO NOT FORGET** to copy the service-file to directory `/etc/systemd/system`.
 ```
 [Service]
 WorkingDirectory=/root
 ```
+
 ### Start the service
 If you have edited all files accordingly, you can start the service and check the status with the following command in the console.
 
