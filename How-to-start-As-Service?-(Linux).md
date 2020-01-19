@@ -12,7 +12,7 @@ TimeoutValidation=60
 
 In order for the service to work properly, the file path to the SH file must be specified. Please note where you upload the file and give the path to the directory!
 
-See **mission-chief.service**. **DO NOT FORGET** to copy the service-file to directory `/etc/systemd/system`.
+See **mission-chief.service**. <u>**DO NOT FORGET**</u> to copy the service-file to directory `/etc/systemd/system`.
 ```
 [Service]
 WorkingDirectory=/root
