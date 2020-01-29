@@ -7,7 +7,7 @@
 |1|Type 2 fire engine| 
 |2|Platform truck| 
 |3|Battalion chief unit| 
-|4|Heavy rescue vehicle| 
+|4|Heavy rescue| 
 |5|ALS Ambulance| 
 |6|Mobile air| 
 |7|Water Tanker| 
@@ -19,7 +19,7 @@
 |13|Quint| 
 |14|Police helicopter| 
 |15|Fly-Car| 
-|16|SWAT Armoured Vehicle| 
+|16|SWAT Armoured| 
 |17|ARFF Crash Tender| 
 |18|Rescue Engine| 
 |19|K-9 Unit| 
