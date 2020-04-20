@@ -33,3 +33,8 @@
 |27|BLS Ambulance| 
 |28|EMS Rescue| 
 |29|EMS Chief| 
+|30|Type 3 engine|
+|31|Type 5 engine|
+|32|Type 7 engine| 
+|33|Pumper Tanker|
+|34|Crew Carrier|
