@@ -16,3 +16,9 @@
 |10|SPGaz| 
 |11|Samochód Dowodzenia i Lacznosci| 
 |12|GBARt|
+|13|Podnośnik hydrauliczny|
+|14|Helikopter Policyjny|
+|15|Opancerzony Pojazd SPKP|
+|16|Jednostka K-9|
+|17|Motocykl Policyjny|
+|18|SUV SPKP|
