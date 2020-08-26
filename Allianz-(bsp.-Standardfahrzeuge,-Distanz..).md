@@ -62,7 +62,7 @@ In dem folgenden Beispiel werden Verbandseinsätze aktiviert, aber Geplante-Verb
 #### Bedingungen für das Bearbeiten von Einsätzen
 Jeder Einsatz benötigt eine unterschiedliche Menge an Fahrzeugen, jeweils mit einer Mindestvoraussetzung oder auch an maximal benötigten Fahrzeugmengen, im gesamten. Die erhaltenen Credits unterscheiden sich ebenso! Im Fall das der Wert `0`-festgelegt ist, wird die Bedingung ignoriert.
 
-In dem folgenden Beispiel werden Einsätze erst bearbeitet, die Credits zwischen 500 ODER 1500 liegen.
+In dem folgenden Beispiel werden Einsätze erst bearbeitet, wenn die Credits zwischen 500 ODER 1500 liegen.
 ```
 ...
       "alliance" : {
