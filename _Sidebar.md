@@ -1,8 +1,9 @@
 # Einstellungen
 * [Wie richte ich die Konfiguration ein? (bsp. Lizenz, Anmelden..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Wie-richte-ich-die-Konfiguration-ein%3F-(bsp.-Lizenz,-Anmelden..))
-* (Verbands)-Mission
-* * [Allianz (bsp. Standardfahrzeuge, Distanz..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Allianz-(bsp.-Standardfahrzeuge,-Distanz..))
-* * [Mission (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Mission-(bsp.-Distanz,-Weiteralarmierung..))
+
+# (Verbands)-Mission
+* [Allianz (bsp. Standardfahrzeuge, Distanz..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Allianz-(bsp.-Standardfahrzeuge,-Distanz..))
+* [Mission (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Mission-(bsp.-Distanz,-Weiteralarmierung..))
 
 # Assets
 * [How to create a **Mission Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Mission-Asset)
