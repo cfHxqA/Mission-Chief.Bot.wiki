@@ -1,20 +1,8 @@
-# Settings
-* [How to setup configuration? (eg. Login, License..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-setup-configuration%3F-(eg.-Login,-License..)#login-license)
+# Einstellungen
+* [Wie richte ich die Konfiguration ein? (bsp. Lizenz, Anmelden..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Wie-richte-ich-die-Konfiguration-ein%3F-(bsp.-Lizenz,-Anmelden..))
 ## Missions
-* [How to set up the distance?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-set-up-the-distance)
-* [How to de-/activate?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-de-activate)
-* [How to de-/activate pending/complete reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-de-activate-pendingcomplete-reaction)
-* [How to change the interval of mission reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-interval-of-mission-reaction)
-* [How to change the interval (revocation) of mission reaction?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-interval-revocation-of-mission-reaction)
-* [How to change the speed step?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-mission-configuration%3F#how-to-change-the-speed-step)
-## Missions (Alliance)
-* [How to set up the alliance configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-do-I-set-up-the-alliance-configuration%3F#enable-disable-distance)
-## Missions (Forward)
-* [How to set up the forward configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-forward-configuration%3F#distance-enable-disable)
-## Missions (Share)
-* [How to set up the share configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-share-configuration%3F#enable-disable-missing-vehicle)
-## Missions (Radio Station)
-* [How to set up the radio station configuration?](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-set-up-the-radio-station-configuration%3F)
+* [Allianz (bsp. Standardfahrzeuge, Distanz..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Allianz-(bsp.-Standardfahrzeuge,-Distanz..))
+* [Mission (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Mission-(bsp.-Distanz,-Weiteralarmierung..))
 
 # Assets
 * [How to create a **Mission Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Mission-Asset)
