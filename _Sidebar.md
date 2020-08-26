@@ -3,7 +3,7 @@
 
 # Einsätze
 * [Allianz (bsp. Standardfahrzeuge, Distanz..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Allianz-(bsp.-Standardfahrzeuge,-Distanz..))
-* [Einsatz (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Mission-(bsp.-Distanz,-Weiteralarmierung..))
+* [Einsatz (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Einsatz-(bsp.-Distanz,-Weiteralarmierung..))
 
 # Assets
 * [How to create a **Mission Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Mission-Asset)
