@@ -16,7 +16,7 @@ In dem folgenden Beispiel wird zu einem Verbandseinsatz wird das Fahrzeug `LF 20
 ```
 
 #### Distanz der zu alarmierenden Einsätze festlegen
-Mit den Variablen `alliance.distance` kannst Du den Umkreis/Distanz festlegen, in dem benötigte Fahrzeuge alarmiert werden. Sollten keine Fahrzeuge in der Nähe sein bzw. in der angegebenen Distanz, werden auch keine alarmiert!
+Mit der Variable `alliance.distance` kannst Du den Umkreis/Distanz festlegen, in dem benötigte Fahrzeuge alarmiert werden. Sollten keine Fahrzeuge in der Nähe sein bzw. in der angegebenen Distanz, werden auch keine alarmiert!
 
 In dem folgenden Beispiel wird eine Distanz von 50-KM festgelegt und nur Fahrzeuge in dem Umkreis alarmiert!
 ```
