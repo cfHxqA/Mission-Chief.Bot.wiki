@@ -5,6 +5,7 @@
 * [Allianz (bsp. Standardfahrzeuge, Distanz..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Allianz-(bsp.-Standardfahrzeuge,-Distanz..))
 * [Einsatz (bsp. Distanz, Weiteralarmierung..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Einsatz-(bsp.-Distanz,-Weiteralarmierung..))
 * [Freigabe (bsp. Standardfahrzeuge, Bedingungen..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Freigabe-(bsp.-Standardfahrzeuge,-Bedingungen..))
+* [Sprechwünsche (bsp. Distanz, Kapazität..)](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/Sprechw%C3%BCnsche-(bsp.-Distanz,-Kapazit%C3%A4t..))
 
 # Assets
 * [How to create a **Mission Asset**](https://github.com/cfHxqA/Mission-Chief.Bot/wiki/How-to-create-a-Mission-Asset)
