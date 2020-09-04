@@ -22,3 +22,14 @@
 |16|Jednostka K-9|
 |17|Motocykl Policyjny|
 |18|SUV SPKP|
+|19|S.WOPR|
+|20|Quad|
+|21|L.Ratownicza|
+|22|Ponton|
+|23|Skuter|
+|24|Samochód SLRw|
+|25|Dźwig SP|
+|26|Łódź SP|
+|27|SRWys|
+|28|SLRr|
+|29|GLBA|
